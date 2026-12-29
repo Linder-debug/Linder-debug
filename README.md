@@ -12,28 +12,34 @@
 
 ## GitHub en números
 
-<p align="center">
-  <img src="https://raw.githubusercontent.com/Linder-debug/Linder-debug/main/assets/stats.svg" width="384" alt="GitHub en números: 32 repositorios públicos, 8 proyectos, primer lugar en el Azure Bootcamp 2026.">
-  <img src="https://raw.githubusercontent.com/Linder-debug/Linder-debug/main/assets/activity.svg" width="384" alt="Actividad reciente: Linder-debug.github.io (29 dic 2026), CanguPay (29 dic 2026), buzon-santa-gemini (18 dic 2026), recibo-absurdo-inngest (17 dic 2026).">
-</p>
+<table align="center" border="0" cellspacing="0" cellpadding="6"><tr>
+<td width="50%" align="center" valign="middle"><img src="https://raw.githubusercontent.com/Linder-debug/Linder-debug/main/assets/stats.svg" width="100%" alt="GitHub en números: 32 repositorios públicos, 8 proyectos, primer lugar en el Azure Bootcamp 2026."></td>
+<td width="50%" align="center" valign="middle"><img src="https://raw.githubusercontent.com/Linder-debug/Linder-debug/main/assets/activity.svg" width="100%" alt="Actividad reciente: Linder-debug.github.io (29 dic 2026), CanguPay (29 dic 2026), buzon-santa-gemini (18 dic 2026), recibo-absurdo-inngest (17 dic 2026)."></td>
+</tr></table>
 
 > Ingeniero de sistemas con más de 15 años en tecnología, operaciones y mejora de procesos en minería, banca y servicios. Mi trabajo une la operación real, con presupuesto, proveedores y gente en campo, y la tecnología que la vuelve medible: agentes de IA que resuelven una tarea de punta a punta, cloud con criterio de costo y tokenización aplicada a cadenas productivas.
 
 ## Proyectos destacados
 
-<p align="center">
-<a href="https://github.com/Linder-debug/leadlearn-hackaton-2026-miniweb"><img src="https://raw.githubusercontent.com/Linder-debug/Linder-debug/main/assets/card-leadlearn.svg" width="384" alt="LeadLearn. Primer lugar, Azure Bootcamp 2026 (LEAD UTP). Infraestructura con Bicep: Storage Account y web en App Service con identidad administrada. Stack: Azure, Bicep, App Service."></a>
-<a href="https://github.com/Linder-debug/CanguPay"><img src="https://raw.githubusercontent.com/Linder-debug/Linder-debug/main/assets/card-cangupay.svg" width="384" alt="CanguPay. Pago B2B condicionado sobre Stellar: escrow, agente que verifica reglas y web por roles. Stack: Rust, Soroban, Next.js."></a>
-<br>
-<a href="https://github.com/Linder-debug/crypto-huerta"><img src="https://raw.githubusercontent.com/Linder-debug/Linder-debug/main/assets/card-cryptohuerta.svg" width="384" alt="CryptoHuerta. Inversión tokenizada en arándanos, con trazabilidad de cada lote en cadena. Stack: TypeScript, Arbitrum."></a>
-<a href="https://github.com/Linder-debug/CuyNexo"><img src="https://raw.githubusercontent.com/Linder-debug/Linder-debug/main/assets/card-cuynexo.svg" width="384" alt="CuyNexo. Stellar Codember Perú 2026. Compensación multilateral de deudas entre pymes, con liquidación atómica en testnet. Stack: JavaScript, Stellar."></a>
-<br>
-<a href="https://github.com/Linder-debug/ecovisual"><img src="https://raw.githubusercontent.com/Linder-debug/Linder-debug/main/assets/card-ecovisual.svg" width="384" alt="EcoVisual. Anuncios accesibles para personas sordas, con entrega en tiempo real por WebSocket. Stack: JavaScript, AWS."></a>
-<a href="https://github.com/Linder-debug/sat-contigo"><img src="https://raw.githubusercontent.com/Linder-debug/Linder-debug/main/assets/card-satcontigo.svg" width="384" alt="SAT Contigo. Acceso digital a trámites y servicios, con roles y registro de cada paso. Stack: React, Express, Firebase."></a>
-<br>
-<a href="https://github.com/Linder-debug/recibo-absurdo-inngest"><img src="https://raw.githubusercontent.com/Linder-debug/Linder-debug/main/assets/card-recibo.svg" width="384" alt="El recibo absurdo. Doce patrones de Inngest en un solo flujo, con reintentos, atascos y cupos. Stack: JavaScript, Inngest, Vercel."></a>
-<a href="https://linder-debug.github.io/portafolio.html"><img src="https://raw.githubusercontent.com/Linder-debug/Linder-debug/main/assets/card-conterapia.svg" width="384" alt="ConTerapia. En desarrollo. Coordinación de terapias para pacientes en rehabilitación. Sin repositorio público."></a>
-</p>
+<table align="center" border="0" cellspacing="0" cellpadding="6"><tr>
+<td width="50%" align="center" valign="middle"><a href="https://github.com/Linder-debug/leadlearn-hackaton-2026-miniweb"><img src="https://raw.githubusercontent.com/Linder-debug/Linder-debug/main/assets/card-leadlearn.svg" width="100%" alt="LeadLearn. Primer lugar, Azure Bootcamp 2026 (LEAD UTP). Infraestructura con Bicep: Storage Account y web en App Service con identidad administrada. Stack: Azure, Bicep, App Service."></a></td>
+<td width="50%" align="center" valign="middle"><a href="https://github.com/Linder-debug/CanguPay"><img src="https://raw.githubusercontent.com/Linder-debug/Linder-debug/main/assets/card-cangupay.svg" width="100%" alt="CanguPay. Pago B2B condicionado sobre Stellar: escrow, agente que verifica reglas y web por roles. Stack: Rust, Soroban, Next.js."></a></td>
+</tr></table>
+
+<table align="center" border="0" cellspacing="0" cellpadding="6"><tr>
+<td width="50%" align="center" valign="middle"><a href="https://github.com/Linder-debug/crypto-huerta"><img src="https://raw.githubusercontent.com/Linder-debug/Linder-debug/main/assets/card-cryptohuerta.svg" width="100%" alt="CryptoHuerta. Inversión tokenizada en arándanos, con trazabilidad de cada lote en cadena. Stack: TypeScript, Arbitrum."></a></td>
+<td width="50%" align="center" valign="middle"><a href="https://github.com/Linder-debug/CuyNexo"><img src="https://raw.githubusercontent.com/Linder-debug/Linder-debug/main/assets/card-cuynexo.svg" width="100%" alt="CuyNexo. Stellar Codember Perú 2026. Compensación multilateral de deudas entre pymes, con liquidación atómica en testnet. Stack: JavaScript, Stellar."></a></td>
+</tr></table>
+
+<table align="center" border="0" cellspacing="0" cellpadding="6"><tr>
+<td width="50%" align="center" valign="middle"><a href="https://github.com/Linder-debug/ecovisual"><img src="https://raw.githubusercontent.com/Linder-debug/Linder-debug/main/assets/card-ecovisual.svg" width="100%" alt="EcoVisual. Anuncios accesibles para personas sordas, con entrega en tiempo real por WebSocket. Stack: JavaScript, AWS."></a></td>
+<td width="50%" align="center" valign="middle"><a href="https://github.com/Linder-debug/sat-contigo"><img src="https://raw.githubusercontent.com/Linder-debug/Linder-debug/main/assets/card-satcontigo.svg" width="100%" alt="SAT Contigo. Acceso digital a trámites y servicios, con roles y registro de cada paso. Stack: React, Express, Firebase."></a></td>
+</tr></table>
+
+<table align="center" border="0" cellspacing="0" cellpadding="6"><tr>
+<td width="50%" align="center" valign="middle"><a href="https://github.com/Linder-debug/recibo-absurdo-inngest"><img src="https://raw.githubusercontent.com/Linder-debug/Linder-debug/main/assets/card-recibo.svg" width="100%" alt="El recibo absurdo. Doce patrones de Inngest en un solo flujo, con reintentos, atascos y cupos. Stack: JavaScript, Inngest, Vercel."></a></td>
+<td width="50%" align="center" valign="middle"><a href="https://linder-debug.github.io/portafolio.html"><img src="https://raw.githubusercontent.com/Linder-debug/Linder-debug/main/assets/card-conterapia.svg" width="100%" alt="ConTerapia. En desarrollo. Coordinación de terapias para pacientes en rehabilitación. Sin repositorio público."></a></td>
+</tr></table>
 
 <p align="right"><a href="https://github.com/Linder-debug?tab=repositories"><b>Ver todos los repositorios →</b></a></p>
 

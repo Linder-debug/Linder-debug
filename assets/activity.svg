@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="384" height="140" viewBox="0 0 384 140" role="img" aria-label="Actividad reciente: Linder-debug.github.io (29 dic 2026), CanguPay (29 dic 2026), buzon-santa-gemini (18 dic 2026), recibo-absurdo-inngest (17 dic 2026).">
+  <rect x="0.5" y="0.5" width="383" height="139" rx="14" fill="#fbfcfe" stroke="#e3e7ee"/>
+  <text x="20" y="34" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="11" letter-spacing="1.4" fill="#8a93a3">ACTIVIDAD RECIENTE</text>
+  <text x="20" y="60" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="11.5" fill="#8a93a3">29 dic 2026</text>
+  <text x="96" y="60" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="12.5" font-weight="600" fill="#111827">Linder-debug.github.io</text>
+  <text x="364" y="60" text-anchor="end" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="11" fill="#5b6472">HTML</text>
+  <text x="20" y="82" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="11.5" fill="#8a93a3">29 dic 2026</text>
+  <text x="96" y="82" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="12.5" font-weight="600" fill="#111827">CanguPay</text>
+  <text x="364" y="82" text-anchor="end" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="11" fill="#5b6472">Rust</text>
+  <text x="20" y="104" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="11.5" fill="#8a93a3">18 dic 2026</text>
+  <text x="96" y="104" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="12.5" font-weight="600" fill="#111827">buzon-santa-gemini</text>
+  <text x="364" y="104" text-anchor="end" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="11" fill="#5b6472">TypeScript</text>
+  <text x="20" y="126" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="11.5" fill="#8a93a3">17 dic 2026</text>
+  <text x="96" y="126" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="12.5" font-weight="600" fill="#111827">recibo-absurdo-inngest</text>
+  <text x="364" y="126" text-anchor="end" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="11" fill="#5b6472">JavaScript</text>
+</svg>

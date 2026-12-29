@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="384" height="150" viewBox="0 0 384 150" role="img" aria-label="SAT Contigo. Acceso digital a trámites y servicios, con roles y registro de cada paso. Stack: React · Express · Firebase.">
+  <rect x="0.5" y="0.5" width="383" height="149" rx="14" fill="#fbfcfe" stroke="#e3e7ee"/>
+  <text x="20" y="38" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="17" font-weight="700" fill="#111827">SAT Contigo</text>
+  <text x="20" y="76" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="11.5" fill="#5b6472">Acceso digital a trámites y servicios, con roles y</text>
+  <text x="20" y="92" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="11.5" fill="#5b6472">registro de cada paso.</text>
+  <line x1="20" y1="126" x2="364" y2="126" stroke="#e3e7ee"/>
+  <text x="20" y="141" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="10.5" fill="#8a93a3">React · Express · Firebase</text>
+</svg>

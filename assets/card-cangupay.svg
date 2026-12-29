@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="384" height="150" viewBox="0 0 384 150" role="img" aria-label="CanguPay. Pago B2B condicionado sobre Stellar: escrow, agente que verifica reglas y web por roles. Stack: Rust · Soroban · Next.js.">
+  <rect x="0.5" y="0.5" width="383" height="149" rx="14" fill="#fbfcfe" stroke="#e3e7ee"/>
+  <text x="20" y="38" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="17" font-weight="700" fill="#111827">CanguPay</text>
+  <text x="20" y="76" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="11.5" fill="#5b6472">Pago B2B condicionado sobre Stellar: escrow, agente</text>
+  <text x="20" y="92" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="11.5" fill="#5b6472">que verifica reglas y web por roles.</text>
+  <line x1="20" y1="126" x2="364" y2="126" stroke="#e3e7ee"/>
+  <text x="20" y="141" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="10.5" fill="#8a93a3">Rust · Soroban · Next.js</text>
+</svg>
